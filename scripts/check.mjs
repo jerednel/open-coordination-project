@@ -1,9 +1,10 @@
 import { readFile, access } from 'node:fs/promises';
 
-const required = ['index.html', 'privacy.html', 'styles.css', 'script.js', 'favicon.svg', 'social-card.svg', 'robots.txt', 'sitemap.xml', 'vercel.json'];
+const htmlFiles = ['index.html', 'privacy.html', 'chicago-nonprofit-technology.html'];
+const required = [...htmlFiles, 'styles.css', 'script.js', 'favicon.svg', 'social-card.svg', 'robots.txt', 'sitemap.xml', 'vercel.json'];
 await Promise.all(required.map((file) => access(file)));
 
-for (const file of ['index.html', 'privacy.html']) {
+for (const file of htmlFiles) {
   const html = await readFile(file, 'utf8');
   if (!/<title>[^<]+<\/title>/i.test(html)) throw new Error(`${file}: missing title`);
   if (!/<meta\s+name="description"\s+content="[^"]+"/i.test(html)) throw new Error(`${file}: missing description`);
@@ -19,4 +20,4 @@ for (const phrase of forbidden) {
   if (index.toLowerCase().includes(phrase)) throw new Error(`index.html contains forbidden placeholder/claim: ${phrase}`);
 }
 
-console.log(`Checked ${required.length} required files and 2 HTML documents.`);
+console.log(`Checked ${required.length} required files and ${htmlFiles.length} HTML documents.`);
