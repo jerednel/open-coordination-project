@@ -2,7 +2,9 @@
 
 Open Coordination Project is exploring open, portable systems that help small community organizations spend less time on intake, follow-up, reporting, and information hunting—and more time serving people.
 
-This repository currently contains the project's public research website. The initiative is in discovery: no finished product, customer claims, or performance claims are implied.
+This repository contains the project's public research website: **[open-coordination.vercel.app](https://open-coordination.vercel.app)**.
+
+The initiative is in discovery: no finished product, customer claims, or performance claims are implied.
 
 ## Principles
 

@@ -1,6 +1,6 @@
 import { readFile, access } from 'node:fs/promises';
 
-const required = ['index.html', 'privacy.html', 'styles.css', 'script.js', 'favicon.svg', 'social-card.svg', 'vercel.json'];
+const required = ['index.html', 'privacy.html', 'styles.css', 'script.js', 'favicon.svg', 'social-card.svg', 'robots.txt', 'sitemap.xml', 'vercel.json'];
 await Promise.all(required.map((file) => access(file)));
 
 for (const file of ['index.html', 'privacy.html']) {
