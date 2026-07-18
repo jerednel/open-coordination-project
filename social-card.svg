@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f7f7f4"/>
+  <g transform="translate(84 82)">
+    <path d="M0 12 18 26 36 12M0 36 18 22 36 36" fill="none" stroke="#181817" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="0" cy="12" r="4" fill="#1d6c4d"/><circle cx="36" cy="12" r="4" fill="#1d6c4d"/><circle cx="0" cy="36" r="4" fill="#181817"/><circle cx="36" cy="36" r="4" fill="#181817"/>
+    <text x="56" y="31" font-family="Arial, sans-serif" font-size="24" font-weight="600" fill="#181817">Open Coordination Project</text>
+  </g>
+  <text x="84" y="280" font-family="Arial, sans-serif" font-size="72" font-weight="600" letter-spacing="-4" fill="#181817">More time for community work.</text>
+  <text x="84" y="362" font-family="Arial, sans-serif" font-size="72" font-weight="600" letter-spacing="-4" fill="#85857f">Less time lost to coordination.</text>
+  <text x="84" y="514" font-family="monospace" font-size="18" fill="#1d6c4d">OPEN SYSTEMS · HUMAN AUTHORITY · PUBLIC BENEFIT</text>
+</svg>

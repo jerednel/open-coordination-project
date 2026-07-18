@@ -1,0 +1,9 @@
+{
+  "name": "open-coordination-project",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Public research site for Open Coordination Project",
+  "scripts": {
+    "check": "node scripts/check.mjs"
+  }
+}
